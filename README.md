@@ -1,5 +1,11 @@
 # 🧮 Numerical Methods Full-Stack Web Application
 
+
+🔗 **Live Demo:** [[https://your-numer-web.vercel.app](https://your-numer-web.vercel.app)](https://numer-project-smoky.vercel.app/)  
+💻 **Source Code:** [https://github.com/username/repo-name](https://github.com/username/repo-name)
+
+
+
 ## 🎯 Project Overview
 An interactive full-stack web application designed to solve, visualize, and log numerical analysis computations. Built with a clean separation of concerns—encapsulating mathematical algorithms into reusable JavaScript classes while providing real-time LaTeX rendering, interactive convergence plots, and calculation history tracking.
 
