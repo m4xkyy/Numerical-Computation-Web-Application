@@ -1,8 +1,8 @@
 # 🧮 Numerical Methods Full-Stack Web Application
 
 
-🔗 **Live Demo:** [[https://your-numer-web.vercel.app](https://your-numer-web.vercel.app)](https://numer-project-smoky.vercel.app/)  
-💻 **Source Code:** [https://github.com/username/repo-name](https://github.com/username/repo-name)
+🔗 **Live Demo:** https://numer-project-smoky.vercel.app/
+💻 **Source Code:** https://github.com/m4xkyy/Numerical-Computation-Web-Application
 
 
 
